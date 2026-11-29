@@ -1,4 +1,4 @@
-var deadline = new Date("Nov 27, 2026 19:00:00").getTime(); 
+var deadline = new Date("Dec 5, 2026 19:00:00").getTime(); 
   
 var x = setInterval(function() { 
   
