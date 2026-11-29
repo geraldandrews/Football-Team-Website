@@ -297,7 +297,7 @@ nav {
 }
 
 .opponent-text {
-   color: var(--RoaneCounty);
+   color: var(--FrankfortLight);
    font-weight: 100;
    text-shadow: -1px 0 #fff, 0 1px #fff, 1px 0 #fff, 0 -1px #fff;
 }
