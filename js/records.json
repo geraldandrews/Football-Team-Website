@@ -1,7 +1,7 @@
 [
      {
         "year": "2026",
-        "record": "11-2",
+        "record": "12-2",
         "one": { "date": "8/28", "opponent": "@Graham VA", "result": "33-40 L" }, 
         "two": { "date": "9/4", "opponent": "Princeton", "result": "30-32 L" },
         "three": { "date": "9/11", "opponent": "James Monroe", "result": "60-14 W" },
@@ -17,7 +17,7 @@
         "twelve": { "date": "11/20", "opponent": "Philip Barbour", "result": "45-14 W" },
         "thirteen": { "date": "11/27", "opponent": "Roane County", "result": "39-6 W" },
         "fourteen": { "date": "-", "opponent": "CHAMPIONSHIP", "result": "-" },
-        "fifteen": { "date": "12/5", "opponent": "Frankfort(N)", "result": "-" }
+        "fifteen": { "date": "12/5", "opponent": "Frankfort(N)", "result": "35-14 W" }
     },
     {
         "year": "2025",
