@@ -451,6 +451,10 @@ smalltext {
 }
 
 @media (max-width: 670px) {
+   .countdown img {
+      width: 85%;
+   }
+   
    #clockdiv {
       display: flex;
       font-size: 10px;
