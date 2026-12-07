@@ -276,7 +276,7 @@ nav {
  
 /* Countdown Timer */
 .countdown {
-   width: 85%;
+   width: 75%;
    /**background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url('../Images/mitchell.jpg') no-repeat center center/cover;**/
    background: #ccc;
    margin: auto;
@@ -290,7 +290,7 @@ nav {
 }
 
 .countdown img {
-   width: 75%;
+   width: 85%;
    display: block;
    margin: 25px auto 15px auto;
    border-radius: 5px;
