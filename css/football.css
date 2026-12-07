@@ -293,6 +293,7 @@ nav {
    width: 75%;
    display: block;
    margin: 25px auto;
+   border-radius: 5px;
 }
 
 .teams {
