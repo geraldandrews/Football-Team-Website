@@ -288,6 +288,12 @@ nav {
    font-size: 2rem;
 }
 
+.countdown img {
+   width: 50%;
+   display: block;
+   margin: 0 auto;
+}
+
 .teams {
    width: 100%;
    margin: auto;
