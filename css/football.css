@@ -292,7 +292,9 @@ nav {
 .countdown img {
    width: 75%;
    display: block;
-   margin: 25px auto;
+   margin-top: 25px;
+   margin-left: auto;
+   margin-right: auto;
    border-radius: 5px;
 }
 
