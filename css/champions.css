@@ -73,6 +73,7 @@
  
  .champs td, th {
     border: 1px solid rgb(190, 190, 190);
+    text-align: center;
  }
  
  @media (max-width: 1024px) {
